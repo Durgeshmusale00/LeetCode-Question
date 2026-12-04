@@ -14,7 +14,6 @@
  * }
  */
 class Solution {
-
     class Answer{
         boolean result = true;
     }
