@@ -15,25 +15,26 @@
  */
 class Solution {
     class Answer{
-        boolean result = true;
-    }
+            boolean flag = true;
+        }
 
-    public boolean isBalanced(TreeNode root) {
-        if(root == null) return true;
-     Answer ans = new Answer();
-     helper(root, ans);
-     return ans.result;
-    }
+        public boolean isBalanced(TreeNode root) {
+            if(root == null) return true;
+            Answer ans = new Answer();
+            helper(root, ans);
+            return ans.flag;
+        }
 
     public int helper(TreeNode root, Answer ans){
-    if(!ans.result) return -1;
-    if(root == null ) return -1;
+        //base case 
+        if(!ans.flag) return -1;
+        if(root == null) return -1;
 
-    int left_l = helper(root.left, ans);
-    int right_l = helper(root.right, ans);
+        int left = helper(root.left, ans);
+        int right = helper(root.right, ans);
 
-    if(Math.abs(left_l - right_l) > 1) ans.result = false;
+        if(Math.abs(right-left) > 1) ans.flag = false;
 
-    return Math.max(left_l, right_l) + 1;
+        return Math.max(left, right) + 1;
     }
 }
