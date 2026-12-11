@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3186-maximum-total-damage-with-spell-casting) |
+| [3983-subsequence-after-one-replacement](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -353,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3983-subsequence-after-one-replacement](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3983-subsequence-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
