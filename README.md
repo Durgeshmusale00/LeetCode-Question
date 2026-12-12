@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0005-longest-palindromic-substring) |
+| [0045-jump-game-ii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0062-unique-paths) |
@@ -378,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0039-combination-sum](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0039-combination-sum) |
+| [0045-jump-game-ii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0064-minimum-path-sum) |
@@ -547,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0410-split-array-largest-sum) |
 | [0561-array-partition](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0561-array-partition) |
