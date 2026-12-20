@@ -1,19 +1,13 @@
-
 class Solution {
     public int snakesAndLadders(int[][] board) {
         int n = board.length;
-
-        boolean[] vis = new boolean[n * n + 1];
+        boolean[] vis = new boolean[n *n+1];
         Queue<Integer> q = new LinkedList<>();
-
         q.add(1);
-        vis[1] = true; // Correction 1
-
+        vis[1] = true;
         int step = 0;
-
         while (!q.isEmpty()) {
             int sz = q.size();
-
             while (sz-- > 0) {
                 int x = q.poll();
 
@@ -27,11 +21,9 @@ class Solution {
                     }
 
                     int val = x + k;
-
                     int[] pos = getPosition(val, n);
                     int r = pos[0];
                     int c = pos[1];
-
                     if (board[r][c] != -1) {
                         val = board[r][c];
                     }
@@ -43,23 +35,18 @@ class Solution {
                     q.add(val);
                 }
             }
-
-            step++; // Correction 2
+             step++;
         }
-
         return -1;
     }
 
     public int[] getPosition(int val, int n) {
         int row = (val - 1) / n;
         int col = (val - 1) % n;
-
         if (row % 2 != 0) {
             col = n - 1 - col;
         }
-
         row = n - 1 - row;
-
-        return new int[]{row, col};
+        return new int[] { row, col };
     }
 }
