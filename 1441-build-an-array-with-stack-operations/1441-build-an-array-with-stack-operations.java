@@ -1,23 +1,20 @@
+import java.util.ArrayList;
+import java.util.List;
+
 class Solution {
     public List<String> buildArray(int[] target, int n) {
-        Set<Integer> set = new HashSet<>();
-        for (int i = 0; i < target.length; i++) {
-            set.add(target[i]);
-        }
+        List<String> ops = new ArrayList<>();
+        int idx = 0;
 
-        List<String> lt = new ArrayList<>();
-        int i = 0;
-        int temp = 1;
-        while (i < target.length) {
-            lt.add("Push");
-
-            if (!set.contains(temp)) {
-                lt.add("Pop");
+        for (int i = 1; i <= n && idx < target.length; i++) {
+            ops.add("Push");
+            if (i == target[idx]) {
+                idx++;
             } else {
-                i++;
+                ops.add("Pop");
             }
-            temp++;
         }
-        return lt;
+
+        return ops;
     }
 }
