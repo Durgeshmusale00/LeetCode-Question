@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2022-convert-1d-array-into-2d-array](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2327-number-of-people-aware-of-a-secret](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/2327-number-of-people-aware-of-a-secret) |
 | [3842-toggle-light-bulbs](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -389,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3894-traffic-signal-color](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/3983-subsequence-after-one-replacement) |
 ## Prefix Sum
 |  |
