@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0543-diameter-of-binary-tree) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0200-number-of-islands](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0547-number-of-provinces) |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0213-house-robber-ii) |
 | [0274-h-index](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0274-h-index) |
@@ -535,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0785-is-graph-bipartite) |
 | [1254-number-of-closed-islands](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/1254-number-of-closed-islands) |
@@ -660,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0200-number-of-islands) |
 | [0909-snakes-and-ladders](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0909-snakes-and-ladders) |
 | [0980-unique-paths-iii](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0980-unique-paths-iii) |
 | [0994-rotting-oranges](https://github.com/Durgeshmusale00/LeetCode-Question/tree/master/0994-rotting-oranges) |
